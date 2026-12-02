@@ -118,7 +118,7 @@
 	 <section id="introductions">
 		<title>Introductions</title>
 		 <para>
-			A publication can include an Introduction that orients the reader before the first chapter. Use an Introduction for material that applies to the whole publication and that the reader requires before starting, such as the environment that the reader works in or the prerequisites that the publication assumes.
+			A publication can include an Introduction that orients the reader before the first chapter. Use an Introduction for material that applies to the whole publication and that the reader requires before starting, such as information about the environment that the reader works in or the prerequisites that the publication assumes.
 		</para>
 		 <para>
 			Use "Introduction" as a title only for this publication-level section. Otherwise, do not use "Introduction", "Introduction to <emphasis>X</emphasis>", or "Introducing <emphasis>X</emphasis>" as a chapter or section title elsewhere in the publication.
