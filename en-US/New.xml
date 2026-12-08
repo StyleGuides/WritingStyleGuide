@@ -5,6 +5,45 @@
 ]>
 <section id="new">
         <title>New in This Release</title>
+		<formalpara id="new_73">
+		<title>Release 7.3</title>
+            <para>Maintenance release in December 2026, with some added and updated guidance.</para>
+                </formalpara>
+            <itemizedlist>
+				<listitem>
+                                        <para>Major update to guidance about introductory content.
+										Refer to <xref linkend="overall-book-design"/>, <xref linkend="verbs-titles"/>, <xref linkend="heading-avoid"/>, and <xref linkend="heading-placement"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Updated and expanded guidance about when to use words that end with "-ing".
+										Refer to <xref linkend="ing-words"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Updated guidance about citing other works.
+										Refer to <xref linkend="other-works"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Updated guidance for "backward-compatible" and "forward-compatible".
+										Refer to <xref linkend="backward-compatible"/> and <xref linkend="forward-compatible"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Added an entry for "Day 0, Day 1, Day 2".
+										Refer to <xref linkend="day0"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Updated the entry for "display" to clarify usage.
+										Refer to <xref linkend="display"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Added an entry for "endpoint".
+										Refer to <xref linkend="endpoint"/>.</para>
+				</listitem>
+				<listitem>
+                                        <para>Various other fixes.</para>
+				</listitem>
+
+			</itemizedlist>
+
 		<formalpara id="new_72">
 		<title>Release 7.2</title>
             <para>Maintenance release in March 2026, with some added and updated guidance.</para>
