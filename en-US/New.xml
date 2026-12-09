@@ -27,6 +27,10 @@
 										Refer to <xref linkend="backward-compatible"/> and <xref linkend="forward-compatible"/>.</para>
 				</listitem>
 				<listitem>
+                                        <para>Added entries for "agentic AI" and "predictive AI".
+										Refer to <xref linkend="agentic-ai"/> and <xref linkend="predictive-ai"/>.</para>
+				</listitem>
+				<listitem>
                                         <para>Added an entry for "Day 0, Day 1, Day 2".
 										Refer to <xref linkend="day0"/>.</para>
 				</listitem>
