@@ -212,6 +212,19 @@
 			</listitem>
 
 		</varlistentry>
+		 <varlistentry id="predictive-ai">
+			<term>predictive AI</term>
+			 <listitem>
+				<para>
+					An AI model that uses data to forecast or infer a highly likely prediction of possible future outcomes. Do not use title case or abbreviate to "PAI".
+				</para>
+				<para>
+          Refer also to <xref linkend="artificial-intelligence"/>.
+				</para>
+
+			</listitem>
+
+		</varlistentry>
 		 <varlistentry id="press">
 			<term>press</term>
 			 <listitem>

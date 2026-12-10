@@ -65,7 +65,19 @@
 			</listitem>
 
 		</varlistentry>
+		 <varlistentry id="agentic-ai">
+			<term>agentic AI</term>
+			 <listitem>
+				<para>
+					A software system that interacts with data and tools with minimal required human intervention. With an emphasis on goal-oriented behavior, the system can accomplish tasks by creating a list of steps and performing them autonomously. Do not use title case or abbreviate to "AAI".
+				</para>
+				<para>
+          Refer also to <xref linkend="artificial-intelligence"/>.
+				</para>
 
+			</listitem>
+
+		</varlistentry>
 		 <varlistentry id="agile-development">
 			<term role="true">agile</term>
       <term role="true">agile development</term>
